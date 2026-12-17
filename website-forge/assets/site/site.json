@@ -1,0 +1,17 @@
+{
+  "name": "__SITE_NAME__",
+  "ready": false,
+  "baseUrl": "https://example.invalid/",
+  "allowedOrigins": ["https://example.invalid"],
+  "timeoutMs": 30000,
+  "authProfiles": {
+    "browser": {
+      "pageOrigin": "https://example.invalid",
+      "allowedOrigins": ["https://example.invalid"],
+      "cdpEnv": "WEBSITE_CDP_URL",
+      "cookieNames": [],
+      "cookieUrls": [],
+      "bindings": []
+    }
+  }
+}
